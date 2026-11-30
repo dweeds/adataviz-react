@@ -19,6 +19,8 @@ export const formaterDefibrillateur = (brut) => {
     nom: brut.nom_etabl,
     codePostal: brut.code_post,
     arrondissement: formaterArrondissement(brut.code_post),
+    typeEtablissement: brut.type_etabl,
+    adressePostale: brut.adr_post,
   };
 };
 
